@@ -26,7 +26,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
       -o /out/migrate ./cmd/migrate
 
 # ---------- runtime stage ----------
-FROM alpine:3.21
+FROM alpine:3.25
 
 # wget (busybox) is used by the container HEALTHCHECK; tzdata for Asia/Tokyo.
 RUN apk add --no-cache ca-certificates tzdata && \
